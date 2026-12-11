@@ -33,15 +33,13 @@ h2, li, #footer-paragraph {
 #welcome-section {
     display: flex;
     align-items: center;
-    border: 1px solid black;
     background-color: #1F2937;
     color: #F9FAF8;
-    height: 400px;
+    height: 500px;
 }
 #welcome-left, #welcome-right {
     width: 50%;
     height: 100%;
-    border: 1px solid black;
 }
 #welcome-left {
     display: flex;
@@ -71,7 +69,7 @@ button {
     background-color: #2756a1;
 }
 h1 {
-    font-size: 48px;
+    font-size: 54px;
 }
 .welcome-left-text {
     padding: 25px 0 0 0;
@@ -95,25 +93,60 @@ footer {
 
 /* RANDOM INFO SECTION STYLES */
 #random-info-top-section {
-    height: 400px;
+    height: 500px;
+    padding-top: 40px;
 }
 #random-info-header {
     text-align: center;
-    padding-top: 25px;
+    margin-top: 25px;
     color: black;
-    border: 1px solid black;
     font-size: 34px;;
 }
 #random-information-section {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    border: 1px solid black;
     height: 331px;
 }
 .random-info-square {
-    width: 150px;
-    height: 150px;
+    width: 200px;
+    height: 200px;
     border-radius: 15px;
-    border: 5px solid #3882F6;
+    border: 3px solid #3882F6;
+}
+
+/* TESTIMONIAL SECTION */
+#testimonial-top-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+    height: 500px;
+    padding-top: 60px;
+}
+#testimonial-quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-style: italic;
+    font-weight: 300;
+    margin: 30px 8%;
+}
+#testimonial-author {
+    font-weight: 600;
+}
+
+/* CALL TO ACTION SECTION STYLES */
+#call-action-top-section {
+    background-color: white;
+    height: 400px;
+}
+#call-action-box {
+    display: flex;
+    background-color: #3882F6;
+    color: white;
+    border-radius: 10px;
+    padding: 50px 50px 0px 50px;
+    height: 140px;
+    font-size: 20px;
 }
