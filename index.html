@@ -5,21 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Odin Landing Page</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h2>Header Logo</h2>
+    <header class="page-section">
+        <h2>Aaron McCollum</h2>
         <ul>
-            <li>Link One</li>
-            <li>Link Two</li>
-            <li>Link Three</li>
+            <li>About</li>
+            <li>Blog</li>
+            <li>Connect</li>
         </ul>
     </header>
-    <section></section>
-    <section></section>
-    <section></section>
-    <section></section>
-    <footer>
+    <section class="page-section" id="welcome-section">
+        <section id="welcome-left">
+            <h1 class="welcome-left-text">Your low-code and web development specialist</h1>
+            <p class="welcome-left-text welcome-left-paragraph">Aaron is a self-taught software developer who provides actionable solutions using Pegasystems low-code platform and web development technologies.</p>
+            <button class="welcome-left-button">Let's connect!</button>
+        </section>
+        <section id="welcome-right">
+            <img id="profile-picture" src="./images/profile-pic.jpg" />
+        </section>
+    </section>
+    <section id="random-info-top-section" class="page-section">
+        <h2 id="random-info-header">Some random information.</h2>
+        <section id="random-information-section">
+            <div class="random-info-square"></div>
+            <div class="random-info-square"></div>
+            <div class="random-info-square"></div>
+            <div class="random-info-square"></div>
+        </section>
+    </section>
+    <section class="page-section"></section>
+    <section class="page-section"></section>
+    <footer class="page-section">
         <p id="footer-paragraph">Made by Aaron. Fueled with coffee ☕️</p>
     </footer>
 </body>
