@@ -1,173 +1,259 @@
+/* ==========================================================================
+   VARIABLES
+   ========================================================================== */
+:root {
+    --color-dark: #1F2937;
+    --color-light: #F9FAF8;
+    --color-gray: #E5E7EB;
+    --color-primary: #3882F6;
+    --color-primary-dark: #2756a1;
+
+    --section-height: 500px;
+}
+
+/* ==========================================================================
+   RESET
+   ========================================================================== */
 * {
     margin: 0;
     padding: 0;
-    font-family: "Roboto", sans-serif;;
+    font-family: "Roboto", sans-serif;
 }
-header {
+
+/* ==========================================================================
+   SHARED / REUSED RULES
+   ========================================================================== */
+
+/* Flex containers */
+header,
+ul,
+footer,
+#welcome-section,
+#welcome-left,
+#welcome-right,
+#random-information-section,
+#testimonial-top-section,
+#call-action-top-section,
+#call-action-box,
+#call-action-div-right {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #1F2937;
-    height: 80px;
 }
-header, .page-section, footer {
+
+/* Vertically centered flex containers */
+header,
+footer,
+#welcome-section,
+#welcome-right,
+#random-information-section,
+#testimonial-top-section,
+#call-action-top-section,
+#call-action-box {
+    align-items: center;
+}
+
+/* Horizontally centered flex containers */
+footer,
+#welcome-left,
+#welcome-right,
+#testimonial-top-section,
+#call-action-top-section {
+    justify-content: center;
+}
+
+/* Column flex containers */
+#welcome-left,
+#testimonial-top-section {
+    flex-direction: column;
+}
+
+/* Dark backgrounds */
+header,
+footer,
+#welcome-section {
+    background-color: var(--color-dark);
+}
+
+/* Light text */
+h2,
+li,
+#footer-paragraph,
+#welcome-section,
+.welcome-left-button,
+#sign-up-btn {
+    color: var(--color-light);
+}
+
+/* Horizontal page padding */
+header,
+.page-section,
+footer {
     padding: 0 13%;
 }
+
+/* Full-size section heights */
+#welcome-section,
+#random-info-top-section,
+#testimonial-top-section {
+    height: var(--section-height);
+}
+
+/* Half-width columns */
+#welcome-left,
+#welcome-right,
+#call-action-div-right {
+    width: 50%;
+}
+
+#welcome-left,
+#welcome-right {
+    height: 100%;
+}
+
+/* Call-to-action style buttons */
+.welcome-left-button,
+#sign-up-btn {
+    height: 40px;
+    width: 140px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: var(--color-primary);
+    font-size: 16px;
+}
+
+.welcome-left-button:hover,
+#sign-up-btn:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* ==========================================================================
+   BASE ELEMENTS
+   ========================================================================== */
+button {
+    width: 60px;
+}
+
+h1 {
+    font-size: 54px;
+}
+
+/* ==========================================================================
+   HEADER / NAVIGATION
+   ========================================================================== */
+header {
+    justify-content: space-between;
+    height: 80px;
+}
+
 ul {
-    display: flex;
     list-style-type: none;
 }
+
 li {
     padding-left: 30px;
     font-size: 18px;
 }
+
 li:hover {
     color: lightgray;
 }
-h2, li, #footer-paragraph {
-    color: #F9FAF8;
+
+/* ==========================================================================
+   WELCOME SECTION
+   ========================================================================== */
+.welcome-left-text {
+    padding: 25px 0 0;
 }
 
-#welcome-section {
-    display: flex;
-    align-items: center;
-    background-color: #1F2937;
-    color: #F9FAF8;
-    height: 500px;
-}
-#welcome-left, #welcome-right {
-    width: 50%;
-    height: 100%;
-}
-#welcome-left {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-#welcome-right {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-button {
-    width: 60px;
-}
-.welcome-left-button {
-    margin-top: 35px;
-    height: 40px;
-    width: 140px;
-    padding: 5px;
-    border: none;
-    border-radius: 5px;
-    background-color: #3882F6;
-    color: #F9FAF8;
-    font-size: 16px;
-}
-.welcome-left-button:hover {
-    background-color: #2756a1;
-}
-h1 {
-    font-size: 54px;
-}
-.welcome-left-text {
-    padding: 25px 0 0 0;
-}
 .welcome-left-paragraph {
     font-size: 20px;
 }
 
-footer {
-    height: 110px;
-    background-color: #1F2937;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.welcome-left-button {
+    margin-top: 35px;
+    border: none;
 }
+
 #profile-picture {
     border-radius: 50%;
     width: 50%;
     height: auto;
 }
 
-/* RANDOM INFO SECTION STYLES */
+/* ==========================================================================
+   RANDOM INFO SECTION
+   ========================================================================== */
 #random-info-top-section {
-    height: 500px;
     padding-top: 40px;
 }
+
 #random-info-header {
-    text-align: center;
     margin-top: 25px;
     color: black;
-    font-size: 34px;;
+    font-size: 34px;
+    text-align: center;
 }
+
 #random-information-section {
-    display: flex;
     justify-content: space-around;
-    align-items: center;
     height: 331px;
 }
+
 .random-info-square {
     width: 200px;
     height: 200px;
+    border: 3px solid var(--color-primary);
     border-radius: 15px;
-    border: 3px solid #3882F6;
 }
 
-/* TESTIMONIAL SECTION */
+/* ==========================================================================
+   TESTIMONIAL SECTION
+   ========================================================================== */
 #testimonial-top-section {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-color: #E5E7EB;
-    height: 500px;
     padding-top: 60px;
+    background-color: var(--color-gray);
 }
+
 #testimonial-quote {
+    margin: 30px 8%;
+    color: var(--color-dark);
     font-size: 36px;
-    color: #1F2937;
     font-style: italic;
     font-weight: 300;
-    margin: 30px 8%;
 }
+
 #testimonial-author {
     font-weight: 600;
 }
 
-/* CALL TO ACTION SECTION STYLES */
+/* ==========================================================================
+   CALL TO ACTION SECTION
+   ========================================================================== */
 #call-action-top-section {
-    background-color: white;
     height: 400px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    background-color: white;
 }
+
 #call-action-box {
-    display: flex;
-    background-color: #3882F6;
-    color: white;
-    border-radius: 10px;
-    padding: 0px 10%;
-    height: 180px;
     width: 100%;
+    height: 180px;
+    padding: 0 10%;
+    border-radius: 10px;
+    background-color: var(--color-primary);
+    color: white;
     font-size: 20px;
-    align-items: center;
 }
+
+#call-action-div-right {
+    justify-content: end;
+}
+
 #sign-up-btn {
     border: 2px white solid;
-    border-radius: 5px;
-    background-color: #3882F6;
-    color: #F9FAF8;
-    font-size: 16px;
-    height: 40px;
-    width: 140px;
-    padding: 5px;
 }
-#sign-up-btn:hover {
-    background-color: #2756a1;
-}
-#call-action-div-right {
-    display: flex;
-    justify-content: end;
-    width: 50%;
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+footer {
+    height: 110px;
 }
