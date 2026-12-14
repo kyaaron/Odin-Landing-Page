@@ -195,7 +195,7 @@ li:hover {
 #card-container {
     display: flex;
     justify-content: space-between;
-    padding-top: 60px;
+    padding-top: 30px;
 }
 
 #random-info-header {
@@ -206,8 +206,8 @@ li:hover {
 
 #card {
     background-color: white;
-    width: 340px;
-    height: 300px;
+    width: 380px;
+    height: 340px;
     border-radius: 10px;
 }
 
@@ -228,14 +228,14 @@ img {
 }
 
 #card-paragraph {
-    padding-bottom: 20px;
+    padding-bottom: 30px;
 }
 
 span {
     background-color: lightblue;
     border-radius: 5px;
     padding: 5px;
-    margin: 5px 5px 5px 0;
+    margin: 5px 20px 5px 0;
 }
 
 a {
@@ -246,7 +246,7 @@ a {
    TESTIMONIAL SECTION
    ========================================================================== */
 #testimonial-top-section {
-    padding-top: 60px;
+    height: 320px;
 }
 
 #testimonial-quote {
@@ -267,7 +267,7 @@ a {
 #call-action-top-section {
     display: flex;
     flex-direction: column;
-    height: 400px;
+    height: 440px;
     background-color: var(--color-primary);
     justify-content: flex-start;
     align-items: center;
@@ -285,7 +285,7 @@ a {
 }
 
 #form-header {
-    padding-top: 40px;
+    padding-top: 60px;
     font-size: 34px;
 }
 
