@@ -9,6 +9,7 @@
     --color-primary-dark: #2756a1;
 
     --section-height: 500px;
+    scroll-behavior: smooth;
 }
 
 /* ==========================================================================
@@ -155,6 +156,10 @@ li {
 
 li:hover {
     color: lightgray;
+}
+
+#connect-link {
+    color: var(--color-light);
 }
 
 /* ==========================================================================
