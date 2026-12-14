@@ -246,7 +246,22 @@ a {
    TESTIMONIAL SECTION
    ========================================================================== */
 #testimonial-top-section {
-    height: 320px;
+    height: 300px;
+    display: block;
+}
+
+#social-header {
+    font-size: 34px;
+    color: black;
+    text-align: center;
+    padding: 60px 0 30px 0;
+}
+
+#social-button-div {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
 }
 
 #testimonial-quote {
@@ -259,6 +274,16 @@ a {
 
 #testimonial-author {
     font-weight: 600;
+}
+
+.social-buttons {
+    width: 160px;
+    height: 70px;
+    color: white;
+    background-color: var(--color-dark);
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
 }
 
 /* ==========================================================================
