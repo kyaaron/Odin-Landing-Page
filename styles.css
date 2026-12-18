@@ -366,3 +366,46 @@ a {
 footer {
     height: 110px;
 }
+
+/* ==========================================================================
+   ABOUT STYLES
+   ========================================================================== */
+#about-header-one {
+    text-align: center;
+    font-size: 40px;
+    padding-top: 20px;
+}
+.about-paragraph {
+    font-size: 20px;
+    padding: 20px 0;
+}
+
+/* ==========================================================================
+   PROJECT STYLES
+   ========================================================================== */
+#project-header-one {
+    text-align: center;
+    font-size: 40px;
+    padding-top: 20px;
+}
+
+#project-section {
+    padding-bottom: 40px;
+}
+
+#projects-paragraph {
+    font-size: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+#project-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-li {
+    color: black;
+    list-style: none;
+    padding: 5px 0 5px 0;
+}
